@@ -1,5 +1,9 @@
 # LAB Pocket Pal
 
+![Pocket Pal concept showing Pip the wren on a square display, a labeled cartridge in the top slot, three front buttons, and a keyring at the lower left.](docs/images/pocket-pal-v0.png)
+
+*Version 0 concept render. The cartridge label stays visible while you play, and the keyring hangs from the opposite end so you can grip the card.*
+
 LAB Pocket Pal is a concept for a virtual-pet keychain built around the [LAB Pocket Cartridge](https://github.com/rustyameadows/LAB-Pocket-Cartridge). The keychain is the habitat. The pet lives on a removable, full-size SD cartridge that carries its name and care history from one compatible host to the next.
 
 Picture Pip, a pocket wren. Slip Pip’s cartridge into the Pal and the bird appears on a small screen. A few tactile buttons let you check in, give it some care, or play for a moment. Lend the card to a friend with another Pal. When it comes back, you can see the care Pip received while it was away.
