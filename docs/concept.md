@@ -12,11 +12,11 @@ Pocket Pal gives a cartridge pet a home you can clip to your keys. A check-in sh
 
 ![Version 0 enclosure study with the Pip cartridge seated above the display and Next, OK, and Back buttons below.](images/pocket-pal-v0.png)
 
-*In this concept render, the orange OK button sits between Next and Back so your thumb can find it by position. The square display gives Pip room to stretch a wing.*
+*In this early enclosure study, the orange OK button sits between Next and Back so your thumb can find it by position. The square display gives Pip room to stretch a wing.*
 
 The first enclosure sketch should start with the full-size cartridge and the fingers that need to grasp it. Leave the labeled edge visible when seated. Put the keyring eyelet where a split ring can swing clear of that edge, the display, and the buttons. With keys attached, try pressing OK one-handed and pulling the card without catching it on the ring.
 
-A small square screen gives the pet room for a recognizable silhouette and one short action label. Three front buttons are the starting point for a paper mock-up. Screen technology, sound, battery choice, and charging can be decided after testing readability and the grip with a card seated.
+A small square color screen gives the pet room for a recognizable silhouette and one short action label. Three front buttons are the starting point for a paper mock-up. Compare 1.30-inch and 1.54-inch color panels for readability with a card seated. Measure backlight current before choosing the battery.
 
 The [version zero PCB concept](hardware-v0.md) shows one way to fit the display, switches, processor, and full-size socket on opposite faces of the same board.
 

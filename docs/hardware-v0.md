@@ -1,21 +1,30 @@
-# Inside the Pocket Pal
+# Inside the color Pocket Pal
 
-![Front and rear placement sketch, processor connections, and power path for the proposed Pocket Pal board.](images/pocket-pal-pcb-v0.svg)
+Version zero targets a square color screen and a full-size Pocket Cartridge. The first board candidate uses the RP2350B, the programmable user processor already in the larger Pocket Computer design. The Pal runs the habitat, reads the pet definition, and writes care history back to the card. [Pocket hardware reference](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/hardware/rev-4/eight-layer-30key-r5/README-r5.md) · [Cartridge and Pip example](cartridge.md)
 
-Version zero lets you insert a memory cartridge, play with its pet, then hand that same pet to another host. Firmware in the Pal draws the wren and handles the buttons. Each cartridge supplies the pet definition and stores its identity and progress. That division lets an ordinary writable SDHC card host Pip. [Cartridge format and Pip example](cartridge.md)
+![Front and rear placement study with color screen, RP2350B, external flash, SD socket, and power connections.](images/pocket-pal-color-pcb-v0.svg)
 
-## Parts for the first prototype
+## Choosing the screen
 
-| Part | Proposed choice and purpose |
-| --- | --- |
-| Processor | **STM32L432KCU6**, an Arm Cortex-M4 in a 5 × 5 mm package, with up to 80 MHz operation, 256 KB flash, and 64 KB SRAM. A complete 128 × 128 one-bit frame occupies 2 KB. The chip has two SPI peripherals and can sleep between button presses. [ST product page](https://www.st.com/en/microcontrollers-microprocessors/stm32l432kc.html) · [MCU datasheet](https://www.st.com/resource/en/datasheet/stm32l432kc.pdf) |
-| Cartridge reader | **Xunpu SD-102** full-size push-pull socket, the J4 part in the Pocket Computer design. Use SPI1 for ordinary SD memory plus the socket’s separate card-detect and write-protect contacts. On insertion, identify the pet before enabling writes. [Pocket Computer storage schematic](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/1ffd3bd9725ad461035bf55d138b6354ba786e3d/hardware/rev-4/eight-layer-30key-r5/layout/LAB-40-30key-8L-r5-panel-storage.kicad_sch) |
-| Display | **Sharp LS013B7DH03**, a 1.28-inch reflective monochrome memory LCD. Its 23 mm square active area holds Pip and a short action label. Drive it from SPI3 and provide the panel’s required periodic inversion signal while an image is visible, including when the CPU sleeps. [Sharp panel dimensions](https://global.sharp/products/device/lineup/selection/lcd/mobile/index.html) · [Sharp panel datasheet](https://cdn.sparkfun.com/assets/d/e/8/9/7/LS013B7DH03_datasheet.pdf) |
-| Controls | Wire Next, OK, and Back to three GPIO inputs. A press wakes the processor. Put serial-wire debug pads (SWD) on the rear so firmware can be loaded and inspected on the bench. |
-| Power | Use a protected single-cell rechargeable LiPo, USB-C charge input, a charger with a system power path, and a 3.0 V buck-boost regulator. Give the SD socket a switchable supply. Finish and verify the save, unmount the card, and release its signal lines before switching that supply off. |
+Both candidates are square IPS panels with 240 × 240 pixels and a four-wire SPI interface. Start with the **1.54-inch panel** for program screens. It gives the same artwork about 18% taller lettering and 40% more visible area. The 1.30-inch panel is the compact alternative if the larger glass crowds the three switches or the display cable.
 
-## Fit and bring-up
+| Candidate | Active area | Panel outline with flex folded |
+| --- | --- | --- |
+| [1.54-inch EastRising ER-TFT1.54-1](https://www.buydisplay.com/download/manual/ER-TFT1.54-1_Datasheet.pdf) | 27.72 × 27.72 mm | 31.52 × 33.72 × 1.90 mm |
+| [1.30-inch EastRising ER-TFT013-1](https://www.buydisplay.com/download/manual/ER-TFT013-1_Datasheet.pdf) | 23.40 × 23.40 mm | 26.16 × 29.22 × 1.50 mm |
 
-The **42 × 49 mm PCB** is a starting outline. Put the display and three switches on the front, with the card socket directly behind the display on the rear. This lets the socket and screen occupy the same area in plan view. The processor sits below the socket, near the power electronics. The cell would sit in the rear shell with a lead to the board. A physical stack-up needs to check space for the cell, connector shell, folded display cable, enclosure walls, and fingers on the card grip.
+![The same Twin Tide game frame shown at the relative active sizes of the two panels.](images/color-panel-comparison.png)
 
-The first electrical test can use a **NUCLEO-L432KC**, the display, and a 3 V full-size SD breakout. Load Pip, record one Care action, and resume the same pet on a second reader. Check recovery after a pull during a save and viewing with a write-protected card. Measure peak SD write current and idle current with the display holding an image. Those measurements determine regulator margin and battery capacity before board layout. [ST development board](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html)
+This preview uses the published Twin Tide cartridge at tick 20 in LAB’s desktop simulator. The frame was quantized to RGB565, scaled from 160 × 160 to 240 × 240, then enlarged for the illustration. The bench test below covers hardware performance. [Twin Tide cartridge](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/examples/Twin-Tide.lab)
+
+## Running Pocket programs
+
+The RP2350B has two 150 MHz Cortex-M33 cores, 520 KiB of SRAM, two hardware SPI controllers, and a 10 × 10 mm package. Fit external QSPI NOR flash for the firmware so the Pal can boot with an empty slot. A full 240 × 240 frame at 16 bits per pixel takes 115,200 bytes (112.5 KiB). This leaves room to try native-color pet animations, menus, and small games. MicroPython heap usage, asset size, and transfer speed set the practical limits for each program. [Raspberry Pi chip documentation](https://www.raspberrypi.com/documentation/microcontrollers/microcontroller-chips.html) · [RP2350 hardware references](https://www.raspberrypi.com/products/rp2350/)
+
+LAB Studio’s existing MicroPython player already renders RGB565 at **160 × 160**, using **50 KiB** for its framebuffer. Keep those coordinates for existing cartridges. A Pal display driver can expand each pair of source pixels into three panel pixels, streaming rows to the LCD without a second full-frame buffer. Native Pal menus can use all 240 × 240 pixels. The pet profile has its own data handler. A Studio game additionally needs a cartridge loader and player, a button mapping, and a policy for its LED outputs. For example, Twin Tide draws successfully in the desktop preview but expects directional controls and a drop action. Its playability with three buttons needs a control test. [Device player](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/pocket_player.py) · [Studio cartridge loader and format](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/studio_store.py)
+
+## Board and first test
+
+- **Front and rear.** On the proposed 42 × 49 mm board, put the display and Next, OK, and Back on the front. The Xunpu SD-102 push-pull socket sits behind the glass, with the MCU and its flash below the socket. Use SPI0 for the panel and SPI1 for the SD card, plus the socket’s card-detect and write-protect contacts. The sketch reserves space in plan view. Check the display flex, battery, soldered connector, enclosure walls, and card grip in a physical stack-up. [Pocket Computer socket reference](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/1ffd3bd9725ad461035bf55d138b6354ba786e3d/hardware/rev-4/eight-layer-30key-r5/layout/LAB-40-30key-8L-r5-panel-storage.kicad_sch)
+- **Battery behavior.** Use a protected single-cell rechargeable pack, USB-C charging with a power path, the reference MCU power circuit, and a dimmable LED backlight driver. A button wakes the screen. After inactivity, turn off the backlight and put the panel to sleep. Finish and verify saves and unmount the card before switching off its supply. Measure active, dimmed, and sleeping current before selecting the cell.
+- **Bench test.** Pair an RP2350B development board with a 240 × 240 SPI display and a full-size SD breakout. Measure frame time for a moving pet and a busy game, including scaling and SPI transfers. Run the Studio game using internal SRAM to check the heap budget. Check that three buttons cover its required actions, then verify that Pip’s last acknowledged save resumes on the second host. [Example RP2350B development board](https://learn.adafruit.com/adafruit-fruit-jam)
