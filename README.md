@@ -10,5 +10,11 @@ Picture Pip, a pocket wren. Slip Pip’s cartridge into the Pal and the bird app
 
 **Concept stage.** The first prototype would test that round trip with one card and two hosts. Display, controls, power, and enclosure dimensions are open design choices.
 
+## Inside the Pal
+
+![Proposed PCB showing the screen and buttons on the front, the SD socket and STM32 processor on the back, and the signal and power connections.](docs/images/pocket-pal-pcb-v0.svg)
+
+The board concept pairs a low-power STM32L432KC with the same full-size socket used in the Pocket Computer design. The processor runs the habitat and the card holds Pip’s identity and progress. [PCB concept and component references](docs/hardware-v0.md)
+
 - [Product concept](docs/concept.md) — the first minute with Pip, the physical layout, and the proposed prototype test.
 - [Cartridge guide](docs/cartridge.md) — the full-size SD format, the sample pet, and the upstream draft for moving a save between hosts.

@@ -18,6 +18,8 @@ The first enclosure sketch should start with the full-size cartridge and the fin
 
 A small square screen gives the pet room for a recognizable silhouette and one short action label. Three front buttons are the starting point for a paper mock-up. Screen technology, sound, battery choice, and charging can be decided after testing readability and the grip with a card seated.
 
+The [version zero PCB concept](hardware-v0.md) shows one way to fit the display, switches, processor, and full-size socket on opposite faces of the same board.
+
 ## First prototype test
 
 ~~~mermaid
