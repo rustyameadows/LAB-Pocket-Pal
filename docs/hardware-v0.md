@@ -4,7 +4,9 @@ Version zero targets a square color screen and a full-size Pocket Cartridge. The
 
 ![Six populated-board views showing the color screen and four switches on the front, with the SD socket, RP2350B, and USB-C on the rear.](images/portrait-board.png)
 
-This drawing records the staggered four-switch board. The D-pad study calls for six or eight switch positions, with the same screen, processor and top cartridge opening. [D-pad mechanical layout and input mapping](controls.md)
+The current square Pal moves four side-push switches to the bottom edge and needs a shorter PCB. [Square PCB edge and component fit](edge-controls.md)
+
+This drawing records the earlier staggered four-switch board. The D-pad study calls for six or eight switch positions, with the same screen, processor and top cartridge opening. [D-pad mechanical layout and input mapping](controls.md)
 
 ## Choosing the screen
 
@@ -25,7 +27,7 @@ The RP2350B has two 150 MHz Cortex-M33 cores, 520 KiB of SRAM, two hardware SPI 
 
 LAB Studio’s existing MicroPython player already renders RGB565 at **160 × 160**, using **50 KiB** for its framebuffer. Keep those coordinates for existing cartridges. A Pal display driver can expand each pair of source pixels into three panel pixels, streaming rows to the LCD without a second full-frame buffer. Native Pal menus can use all 240 × 240 pixels. The pet profile has its own data handler. A Studio game additionally needs a cartridge loader and player, a button mapping, and a policy for its LED outputs. For example, Twin Tide draws successfully in the desktop preview but expects directional controls and a drop action. The D-pad study exercises a directional input profile for this game in the desktop player. [Device player](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/pocket_player.py) · [Studio cartridge loader and format](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/studio_store.py)
 
-## Board and first test
+## Portrait board and first test
 
 - **Front and rear.** On the proposed 35.2 × 58 × 1 mm board, put the display above two staggered pairs of round buttons on the front. Keep visible contact pads off the front deck. The Xunpu SD-102 push-pull socket sits behind the glass, with the MCU and its flash below the socket. Use SPI0 for the panel and SPI1 for the SD card, plus the socket’s card-detect and write-protect contacts. Use four E-Switch TL3301NF160QG switches with Pocket R7 round caps at 13.186 mm horizontal pitch. Offset the lower pair left by half a pitch. The sketch reserves space in plan view. Check the display flex, battery, soldered connector, enclosure walls, and card grip in a physical stack-up. [Pocket Computer socket reference](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/1ffd3bd9725ad461035bf55d138b6354ba786e3d/hardware/rev-4/eight-layer-30key-r5/layout/LAB-40-30key-8L-r5-panel-storage.kicad_sch)
 - **Battery behavior.** Size the coral Dunes rear for a protected 350 mAh, 3.7 V LiPo, USB-C charging with a power path, the reference MCU power circuit, and a dimmable LED backlight driver. A button wakes the screen. After inactivity, turn off the backlight and put the panel to sleep. Finish and verify saves and unmount the card before switching off its supply. Measure active, dimmed, and sleeping current to validate the 350 mAh capacity. [Battery section and runtime assumptions](enclosure.md)
