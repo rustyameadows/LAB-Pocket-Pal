@@ -1,20 +1,20 @@
 # LAB Pocket Pal
 
-![Pocket Pal with a clear acrylic face, three Pocket buttons, a color display and an opaque coral Dunes back.](docs/images/pocket-pal-acrylic-dunes.png)
+LAB Pocket Pal is a virtual-pet keychain built around the full-size LAB Pocket Cartridge. The Pal is the habitat. The removable SD card carries the pet’s name and care history between hosts. [Pocket Cartridge project](https://github.com/rustyameadows/LAB-Pocket-Cartridge)
 
-*The front follows the Pocket Computer’s clear faceplate. The scalloped coral back houses a USB-C rechargeable 350 mAh LiPo. [Enclosure and battery section](docs/enclosure.md)*
+![Three views of the portrait Pal. Four round keys sit below Pip’s screen on the left. The middle coral back wraps around USB-C. The right back stops above the exposed connector.](docs/images/portrait-pack-comparison.png)
 
-LAB Pocket Pal is a concept for a virtual-pet keychain built around the [LAB Pocket Cartridge](https://github.com/rustyameadows/LAB-Pocket-Cartridge). The keychain is the habitat. The pet lives on a removable, full-size SD cartridge that carries its name and care history from one compatible host to the next.
+*From left to right, the shared clear acrylic front, the full Dunes battery back, and the short Dunes battery back.*
 
-Picture Pip, a pocket wren. Slip Pip’s cartridge into the Pal and the bird appears on a small screen. A few tactile buttons let you check in, give it some care, or play for a moment. Lend the card to a friend with another Pal. When it comes back, you can see the care Pip received while it was away.
-
-**Concept stage.** The first prototype would test that round trip with one card and two hosts. The prototype targets a square color screen. The first fit sample uses a 1.54-inch panel and three Pocket keys. Fit and runtime still need bench tests.
+**Print the Pal at actual size.** The two-page black-and-white drawing shows the enclosure from all six sides, the populated board, the tether passage, and the LiPo inside the back. Print on US Letter at 100% and check the 50 mm ruler. [Download the 1:1 outline PDF](docs/print/Pocket-Pal-portrait-actual-size.pdf)
 
 ## Inside the Pal
 
-![Proposed PCB showing the screen and buttons on the front, the SD socket and RP2350B processor on the back, and the signal and power connections.](docs/images/pocket-pal-color-pcb-v0.svg)
+The 39.2 × 62 mm enclosure has a 1.54-inch square color screen, four staggered Pocket keys, and a sideways tether in the upper-right acrylic corner. A protected 350 mAh LiPo lies lengthwise behind the PCB in either coral molding. The RP2350B runs the habitat and reads the full-size cartridge through the top slot. This is a fit study. Key travel, tether strength, USB clearance, and battery life still need physical tests.
 
-The board concept pairs a 1.54-inch color IPS panel with the RP2350B and the same full-size socket used in the Pocket Computer design. The processor runs the habitat and the card holds Pip’s identity and progress. [PCB concept and component references](docs/hardware-v0.md)
+![Six views of the proposed populated PCB with the four switch positions on the front and the SD-102 socket, RP2350B and USB-C on the rear.](docs/images/portrait-board.png)
 
-- [Product concept](docs/concept.md) — the first minute with Pip, the physical layout, and the proposed prototype test.
-- [Cartridge guide](docs/cartridge.md) — the full-size SD format, the sample pet, and the upstream draft for moving a save between hosts.
+- [Enclosure and battery](docs/enclosure.md) covers dimensions, button centers, both USB-C treatments, and the cell pocket.
+- [PCB and display](docs/hardware-v0.md) covers the components and how the RP2350B could render Pocket program screens.
+- [Product concept](docs/concept.md) follows Pip the pocket wren from one Pal to another.
+- [Cartridge guide](docs/cartridge.md) points to the card format, sample pet, and save rules.

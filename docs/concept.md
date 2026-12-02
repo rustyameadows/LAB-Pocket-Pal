@@ -5,16 +5,16 @@ Pocket Pal gives a cartridge pet a home you can clip to your keys. A check-in sh
 ## The first minute
 
 1. **Meet Pip.** Insert the example cartridge. The screen shows a pocket wren and its name. A fresh card offers **Adopt**. A returning card offers **Visit** and resumes the saved pet.
-2. **Check in.** Try three buttons labeled **Next**, **OK**, and **Back**. Next cycles through **Care**, **Play**, and **Eject**. OK chooses the visible action. Back returns to the pet. A care action earns a small wing stretch on screen once its save is confirmed.
+2. **Check in.** Use the four round keys to navigate to **Care**, **Play**, or **Eject**. Show the available actions on screen so the first fit sample can use unmarked caps. A care action earns a small wing stretch on screen once its save is confirmed.
 3. **Take Pip along.** Choose Eject and wait for **Safe to remove**. Slip the cartridge into another compatible host. It should recognize the same individual and show the care it just received.
 
 ## On a keyring
 
-![Clear acrylic Pocket Pal front and sculpted coral battery back.](images/pocket-pal-acrylic-dunes.png)
+![Clear acrylic Pocket Pal front with four staggered keys, plus two lengths of coral battery back.](images/portrait-pack-comparison.png)
 
-The flat clear acrylic face shows a black deck below the color screen. Three Pocket Computer caps sit in one row, with a coral OK key between clear Next and Back keys. The full-size cartridge enters at the top. The split ring anchors to a reinforced lower corner, clear of the card grip.
+The flat clear acrylic face shows a black deck below the color screen. Four Pocket Computer caps sit in two rows. The lower pair shifts half a key pitch to the left and the whole group centers beneath the screen. The full-size cartridge enters at the top. A cord threads sideways through the upper-right acrylic corner, clear of the front face.
 
-Turn the Pal over and the coral shell forms a shallow Dunes grip. The 350 mAh LiPo lies inside that molding, across the lower half behind the keys. Charging uses the bottom USB-C port. [Battery placement and case section](enclosure.md) · [Board and 1.54-inch screen](hardware-v0.md)
+Turn the Pal over and the coral shell forms a shallow Dunes grip. The 350 mAh LiPo lies lengthwise inside that molding behind the PCB. One version wraps around the bottom USB-C port. The other ends above it and leaves the connector exposed on the board. [Battery placement and case section](enclosure.md) · [Board and 1.54-inch screen](hardware-v0.md)
 
 ## First prototype test
 
