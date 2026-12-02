@@ -4,6 +4,8 @@ Version zero targets a square color screen and a full-size Pocket Cartridge. The
 
 ![Six populated-board views showing the color screen and four switches on the front, with the SD socket, RP2350B, and USB-C on the rear.](images/portrait-board.png)
 
+This drawing records the staggered four-switch board. The D-pad study calls for six or eight switch positions, with the same screen, processor and top cartridge opening. [D-pad mechanical layout and input mapping](controls.md)
+
 ## Choosing the screen
 
 Both candidates are square IPS panels with 240 × 240 pixels and a four-wire SPI interface. Start with the **1.54-inch panel** for program screens. It gives the same artwork about 18% taller lettering and 40% more visible area. The 1.30-inch panel is the compact alternative if the larger glass crowds the four switches or the display cable.
@@ -21,7 +23,7 @@ This preview uses the published Twin Tide cartridge at tick 20 in LAB’s deskto
 
 The RP2350B has two 150 MHz Cortex-M33 cores, 520 KiB of SRAM, two hardware SPI controllers, and a 10 × 10 mm package. Fit external QSPI NOR flash for the firmware so the Pal can boot with an empty slot. A full 240 × 240 frame at 16 bits per pixel takes 115,200 bytes (112.5 KiB). This leaves room to try native-color pet animations, menus, and small games. MicroPython heap usage, asset size, and transfer speed set the practical limits for each program. [Raspberry Pi chip documentation](https://www.raspberrypi.com/documentation/microcontrollers/microcontroller-chips.html) · [RP2350 hardware references](https://www.raspberrypi.com/products/rp2350/)
 
-LAB Studio’s existing MicroPython player already renders RGB565 at **160 × 160**, using **50 KiB** for its framebuffer. Keep those coordinates for existing cartridges. A Pal display driver can expand each pair of source pixels into three panel pixels, streaming rows to the LCD without a second full-frame buffer. Native Pal menus can use all 240 × 240 pixels. The pet profile has its own data handler. A Studio game additionally needs a cartridge loader and player, a button mapping, and a policy for its LED outputs. For example, Twin Tide draws successfully in the desktop preview but expects directional controls and a drop action. Its playability with the four staggered buttons needs a control test. [Device player](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/pocket_player.py) · [Studio cartridge loader and format](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/studio_store.py)
+LAB Studio’s existing MicroPython player already renders RGB565 at **160 × 160**, using **50 KiB** for its framebuffer. Keep those coordinates for existing cartridges. A Pal display driver can expand each pair of source pixels into three panel pixels, streaming rows to the LCD without a second full-frame buffer. Native Pal menus can use all 240 × 240 pixels. The pet profile has its own data handler. A Studio game additionally needs a cartridge loader and player, a button mapping, and a policy for its LED outputs. For example, Twin Tide draws successfully in the desktop preview but expects directional controls and a drop action. The D-pad study exercises a directional input profile for this game in the desktop player. [Device player](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/pocket_player.py) · [Studio cartridge loader and format](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/studio/studio_store.py)
 
 ## Board and first test
 

@@ -2,17 +2,19 @@
 
 LAB Pocket Pal is a virtual-pet keychain built around the full-size LAB Pocket Cartridge. The Pal is the habitat. The removable SD card carries the pet’s name and care history between hosts. [Pocket Cartridge project](https://github.com/rustyameadows/LAB-Pocket-Cartridge)
 
-![Three views of the portrait Pal. Four round keys sit below Pip’s screen on the left. The middle coral back wraps around USB-C. The right back stops above the exposed connector.](docs/images/portrait-pack-comparison.png)
+![Two D-pad front concepts with Pip on screen. The left has a four-button grid. The right has larger A and B keys.](docs/images/dpad-controls.png)
 
-*From left to right, the shared clear acrylic front, the full Dunes battery back, and the short Dunes battery back.*
+The latest control study compares a one-piece D-pad and a **four-key grid** with the same D-pad and **two larger A/B buttons**. The grid adds direct access to Pip’s status and care. Both fronts fit the same 39.2 × 62 mm body. [Controls, layout dimensions, and game mapping](docs/controls.md)
 
-**Print the Pal at actual size.** The two-page black-and-white drawing shows the enclosure from all six sides, the populated board, the tether passage, and the LiPo inside the back. Print on US Letter at 100% and check the 50 mm ruler. [Download the 1:1 outline PDF](docs/print/Pocket-Pal-portrait-actual-size.pdf)
+**Print at actual size.** Compare the two fronts with the previous staggered buttons on one black-and-white sheet. A second drawing shows all six enclosure views, the earlier populated board, the side tether, and the LiPo inside the full and short backs. Print on US Letter at 100% and measure the 50 mm ruler. [Control comparison](docs/print/Pocket-Pal-controls-at-actual-size.pdf) · [Enclosure and battery outlines](docs/print/Pocket-Pal-portrait-actual-size.pdf)
 
 ## Inside the Pal
 
-The 39.2 × 62 mm enclosure has a 1.54-inch square color screen, four staggered Pocket keys, and a sideways tether in the upper-right acrylic corner. A protected 350 mAh LiPo lies lengthwise behind the PCB in either coral molding. The RP2350B runs the habitat and reads the full-size cartridge through the top slot. This is a fit study. Key travel, tether strength, USB clearance, and battery life still need physical tests.
+The 39.2 × 62 mm enclosure has a 1.54-inch square color screen and a sideways tether in the upper-right acrylic corner. A protected 350 mAh LiPo lies lengthwise behind the PCB in either coral molding. The RP2350B runs the habitat and reads the full-size cartridge through the top slot. This is a fit study. Key travel, tether strength, USB clearance, and battery life still need physical tests.
 
-![Six views of the proposed populated PCB with the four switch positions on the front and the SD-102 socket, RP2350B and USB-C on the rear.](docs/images/portrait-board.png)
+![Six views of the earlier populated PCB with the four staggered switch positions on the front and the SD-102 socket, RP2350B and USB-C on the rear.](docs/images/portrait-board.png)
+
+The PCB above uses the earlier four-key layout. The D-pad designs require six or eight switch stations.
 
 - [Enclosure and battery](docs/enclosure.md) covers dimensions, button centers, both USB-C treatments, and the cell pocket.
 - [PCB and display](docs/hardware-v0.md) covers the components and how the RP2350B could render Pocket program screens.

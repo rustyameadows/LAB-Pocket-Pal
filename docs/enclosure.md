@@ -4,7 +4,9 @@
 
 The clear acrylic front borrows its polished edge, black deck, and domed keys from the Pocket Computer’s magnetic-front study. Both opaque backs use the broad scallops of the coral Dunes molding. A flat insulated bed holds the cell behind the board. [Pocket Computer Dunes R14 construction](https://github.com/rustyameadows/LAB-Pocket-Computer/blob/main/hardware/rev-4/battery-cartridge-r14/Assembly-r14.md)
 
-## Front and tether
+The front in the rear-pack comparison uses the earlier four-key layout. The D-pad study shares the same outer envelope and compares two new switch placements. [D-pad front options](controls.md)
+
+## Staggered front and shared tether
 
 The **39.2 × 62 mm** body leaves **5.74 mm** from the lit LCD area to the body edge on the top, left, and right. The four caps and screen are the only features on the face. The top-center slot accepts the full-size Pocket Cartridge.
 
