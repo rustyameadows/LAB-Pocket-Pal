@@ -17,13 +17,13 @@
 <line x1="235" y1="253" x2="244" y2="253" stroke="#637069" stroke-width="2"/>
 <line x1="257" y1="253" x2="266" y2="253" stroke="#637069" stroke-width="2"/>
 <line x1="279" y1="253" x2="288" y2="253" stroke="#637069" stroke-width="2"/>
-<rect x="75" y="285" width="294" height="343" rx="23" fill="#285849" stroke="#1a2e2a" stroke-width="2.4"/>
+<rect x="75" y="285" width="294" height="343" rx="23" fill="#292e30" stroke="#1a2e2a" stroke-width="2.4"/>
 <circle cx="94" cy="303" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
 <circle cx="94" cy="303" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
 <circle cx="350" cy="303" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
 <circle cx="350" cy="303" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
-<circle cx="94" cy="608" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
-<circle cx="94" cy="608" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
+<circle cx="350" cy="608" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
+<circle cx="350" cy="608" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
 <rect x="112" y="293" width="220" height="236" rx="4" fill="#444e4b" stroke="#24372d" stroke-width="2"/>
 <rect x="125" y="306" width="194" height="194" rx="3" fill="#abded4" stroke="#293f44" stroke-width="2"/>
 <rect x="249" y="350" width="6" height="6" rx="0" fill="#a65c32" stroke="none" stroke-width="1"/>
@@ -107,22 +107,25 @@
 <text x="222" y="520" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#e3ebce" text-anchor="middle">240 × 240 IPS</text>
 <rect x="197" y="529" width="50" height="9" rx="0" fill="#c89a55" stroke="none" stroke-width="1"/>
 <rect x="187" y="536" width="70" height="8" rx="2" fill="#e3d6b4" stroke="#1a2e2a" stroke-width="1"/>
-<rect x="121" y="548" width="32" height="30" rx="4" fill="#9bab95" stroke="#172f29" stroke-width="2"/>
-<circle cx="137" cy="563" r="9.5" fill="#e8e8d9" stroke="#1a2e2a" stroke-width="2"/>
-<text x="137" y="601" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#e3ebce" text-anchor="middle">NEXT</text>
-<rect x="206" y="548" width="32" height="30" rx="4" fill="#9bab95" stroke="#172f29" stroke-width="2"/>
-<circle cx="222" cy="563" r="9.5" fill="#e78451" stroke="#1a2e2a" stroke-width="2"/>
-<text x="222" y="601" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#e3ebce" text-anchor="middle">OK</text>
-<rect x="291" y="548" width="32" height="30" rx="4" fill="#9bab95" stroke="#172f29" stroke-width="2"/>
-<circle cx="307" cy="563" r="9.5" fill="#e8e8d9" stroke="#1a2e2a" stroke-width="2"/>
-<text x="307" y="601" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#e3ebce" text-anchor="middle">BACK</text>
-<rect x="449" y="285" width="294" height="343" rx="23" fill="#285849" stroke="#1a2e2a" stroke-width="2.4"/>
+<rect x="108.69800000000001" y="548" width="42" height="30" rx="4" fill="#9bab95" stroke="#172f29" stroke-width="2"/>
+<circle cx="129.698" cy="563" r="27" fill="#bdc8c7" stroke="#8d9b9d" stroke-width="2"/>
+<circle cx="129.698" cy="563" r="19" fill="#333c40" stroke="#939f9e" stroke-width="2"/>
+<text x="129.698" y="601" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#e3ebce" text-anchor="middle">NEXT</text>
+<rect x="201.0" y="548" width="42" height="30" rx="4" fill="#9bab95" stroke="#172f29" stroke-width="2"/>
+<circle cx="222.0" cy="563" r="27" fill="#d77b73" stroke="#8d9b9d" stroke-width="2"/>
+<circle cx="222.0" cy="563" r="19" fill="#dc8882" stroke="#939f9e" stroke-width="2"/>
+<text x="222.0" y="601" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#e3ebce" text-anchor="middle">OK</text>
+<rect x="293.302" y="548" width="42" height="30" rx="4" fill="#9bab95" stroke="#172f29" stroke-width="2"/>
+<circle cx="314.302" cy="563" r="27" fill="#bdc8c7" stroke="#8d9b9d" stroke-width="2"/>
+<circle cx="314.302" cy="563" r="19" fill="#333c40" stroke="#939f9e" stroke-width="2"/>
+<text x="314.302" y="601" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#e3ebce" text-anchor="middle">BACK</text>
+<rect x="449" y="285" width="294" height="343" rx="23" fill="#292e30" stroke="#1a2e2a" stroke-width="2.4"/>
 <circle cx="468" cy="303" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
 <circle cx="468" cy="303" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
 <circle cx="724" cy="303" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
 <circle cx="724" cy="303" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
-<circle cx="724" cy="608" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
-<circle cx="724" cy="608" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
+<circle cx="468" cy="608" r="5.8" fill="#e1ba70" stroke="none" stroke-width="1"/>
+<circle cx="468" cy="608" r="3.1" fill="#f6f3ea" stroke="none" stroke-width="1"/>
 <rect x="512" y="247" width="168" height="221" rx="4" fill="#323838" stroke="#1a2e2a" stroke-width="2"/>
 <rect x="519" y="252" width="154" height="25" rx="2" fill="#bf5a32" stroke="none" stroke-width="1"/>
 <text x="596" y="271" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#fff5e2" text-anchor="middle">PIP</text>
@@ -313,5 +316,5 @@
 <path d="M541 797 L548 801 L541 805" fill="none" stroke="#a14023" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="762" y1="801" x2="828" y2="801" stroke="#a14023" stroke-width="2.2"/>
 <path d="M821 797 L828 801 L821 805" fill="none" stroke="#a14023" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="48" y="877" font-family="Lato, Arial, sans-serif" font-size="16" font-weight="400" fill="#4b5b54" text-anchor="start">Placement sketch. Battery sits in the rear shell. Board fit, cell size and runtime need a physical prototype.</text>
+<text x="48" y="877" font-family="Lato, Arial, sans-serif" font-size="16" font-weight="400" fill="#4b5b54" text-anchor="start">Placement sketch. A 350 mAh LiPo sits in the Dunes rear shell. Fit and runtime need a physical prototype.</text>
 </svg>
