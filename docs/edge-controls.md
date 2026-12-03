@@ -1,6 +1,6 @@
 # A square face with four underside buttons
 
-The [R1 mechanical build](../hardware/r1/README.md) resolves this layout into a printable enclosure, crowned oval keys and a routed switch fixture. The following drawing records the earlier concept.
+The [R2 mechanical build](../hardware/r2/README.md) includes the inset rear grip, Pocket-matched card overhang, crowned oval keys and a routed switch fixture. The following drawing records the earlier concept.
 
 ![Straight-on view of Pip inside a square acrylic frame, alongside the bottom end of the same Pal with four small coral keys and a centered USB-C port.](images/bottom-edge-keys.png)
 

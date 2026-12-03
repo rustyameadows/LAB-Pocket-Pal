@@ -1,0 +1,59 @@
+(footprint "M1.6_clearance"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "df3777e2-61fc-49b6-8cf1-9f930370968c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "M1.6_clearance"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7b625b4-c237-4d1f-ac8f-9dadad5d9f86")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8db7f5d7-60cf-46da-8ed4-133e2179e629")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62b35377-8584-4aab-8122-c11fb7d8410c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 1.84 1.84)
+		(drill 1.84)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3c479ef1-46b1-405a-8169-e25dcc335729")
+	)
+	(embedded_fonts no)
+)

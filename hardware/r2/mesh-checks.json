@@ -1,0 +1,53 @@
+{
+  "printed_STLs": {
+    "battery-back.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "connected_solids": 1
+    },
+    "board-fit-gauge.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "connected_solids": 1
+    },
+    "edge-button-print-four.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "connected_solids": 1
+    },
+    "front-frame.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "connected_solids": 1
+    },
+    "inert-cell-gauge.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "connected_solids": 1
+    },
+    "key-retaining-sill.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "connected_solids": 1
+    }
+  },
+  "sampled_rear_floor_min_wall_mm": 1.057,
+  "rear_floor_samples": 351,
+  "sampled_outer_connector_bay_min_wall_mm": 1.395,
+  "sampled_wire_channel_front_wall_mm": 0.884,
+  "lateral_setback_at_seam_mm": [
+    1.166,
+    2.671
+  ],
+  "sampled_max_outward_drift_below_seam_mm": 0.015,
+  "screw_head_annulus_0p40mm_pass": true,
+  "connector_bay_samples": 126,
+  "grip_right_side_peak_to_valley_mm": 1.486,
+  "checks_pass": true
+}
