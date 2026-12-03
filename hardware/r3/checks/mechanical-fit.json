@@ -1,0 +1,48 @@
+{
+  "basis": "KiCad STEP of the populated PCB, R2 device coordinates in millimetres. Envelope models for LCD ribbon, mated plug and local insulating film. Nominal geometry only.",
+  "populated_component_models": 78,
+  "checked_enclosure_and_device_solids": [
+    "front_frame",
+    "key_sill",
+    "LCD_envelope",
+    "clear_lens",
+    "battery_separator",
+    "protected_cell_max",
+    "pocket_cartridge",
+    "button_1",
+    "button_2",
+    "button_3",
+    "button_4",
+    "screw_1",
+    "screw_2",
+    "screw_3",
+    "screw_4",
+    "nut_1",
+    "nut_2",
+    "nut_3",
+    "nut_4",
+    "inset_grip"
+  ],
+  "intersections_above_0.001_mm3": {},
+  "additional_envelope_intersections_above_0.001_mm3": {
+    "mated plug allowance": {},
+    "folded LCD tail": {},
+    "under-header film": {}
+  },
+  "worst_unintended_key_intersection_mm3_over_0.24_mm_travel": {
+    "SW1": 0.0,
+    "SW2": 0.0,
+    "SW3": 0.0,
+    "SW4": 0.0
+  },
+  "minimum_gap_mm": {
+    "J4 to maximum pouch": 0.315,
+    "insulating film to maximum pouch": 0.225,
+    "J4 to inset back": 0.602,
+    "J4 to USB connector": 0.93,
+    "mated plug allowance to inset back": 0.165
+  },
+  "J2 mouth setback_mm": 2.75,
+  "seated_cartridge_projection_mm": 8.25,
+  "verified_physical_sample": false
+}

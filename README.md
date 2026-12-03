@@ -10,9 +10,13 @@ The R2 mechanical prototype wraps a square color display in a clear acrylic lens
 - [Mechanical build and assembly guide](hardware/r2/README.md) includes the battery location, hardware, fit checks and CAD views.
 - [Download the STEP assembly](hardware/r2/Pocket-Pal-R2.step) or the [individual printable parts](hardware/r2/print/).
 - [Print the enclosure and PCB at actual size](hardware/r2/Pocket-Pal-R2-actual-size.pdf) on US Letter at 100%. Both sheets have a 50 mm scale bar.
-- [Switch test PCB and Gerbers](hardware/r2/pcb/) let you try all four controls using physical switches. The powered mainboard is still in development.
+- [Switch test PCB and Gerbers](hardware/r2/pcb/) let you try all four controls using physical switches. The [R3 mainboard](hardware/r3/) carries the powered electronics.
 
 [Compare the rear profiles at the same scale](hardware/r2/views/grip-comparison.jpg) · [Earlier R1 build](hardware/r1/README.md)
+
+## Powered mainboard
+
+[Inspect both sides of the R3 board](hardware/r3/component-map.html) or open the [powered mainboard project and assembly notes](hardware/r3/README.md). The board has the RP2350B, display ZIF, battery header, charger, regulator, USB-C, full-size SD socket and four edge keys.
 
 ## Inside the Pal
 
