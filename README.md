@@ -2,6 +2,8 @@
 
 LAB Pocket Pal is a virtual-pet keychain built around the full-size LAB Pocket Cartridge. The Pal is the habitat. The removable SD card carries the pet’s name and care history between hosts. [Pocket Cartridge project](https://github.com/rustyameadows/LAB-Pocket-Cartridge)
 
+The [R3 acrylic inset revision](hardware/r3/acrylic-inset/) preserves the populated board, enclosure, module CAD and all three turntables under the tag `r3-acrylic-inset`.
+
 ![Soft Dunes and Deep Dunes, two sculpted back faces on the same inset Pocket Pal grip.](hardware/r2/sculpted-backs/back-face-comparison.jpg)
 
 The R2 mechanical prototype wraps a square color display in a clear acrylic lens. Four crowned **4.6 × 2.0 mm** buttons press inward from the bottom edge. The scalloped battery back measures **36.87 mm** across the **39.2 mm** board. It leaves the bare PCB edge visible around the grip. A seated Pocket Cartridge extends **8.25 mm**, matching the 4-inch Pocket Computer.

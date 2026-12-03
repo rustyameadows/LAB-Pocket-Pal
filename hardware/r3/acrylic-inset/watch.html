@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>LAB Pocket Pal R3 · 360°</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#161616;color:#f5f4ef;font-family:system-ui,sans-serif}
+main{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:14px}
+.references{display:flex;justify-content:center;flex-wrap:wrap;gap:5px 18px;font-size:.82rem;color:#ccc}.stage{position:relative;width:min(100%,calc(100dvh - 125px),960px);aspect-ratio:1;background:#c4c4c3}
+video{width:100%;height:100%;display:block}
+video[hidden]{display:none}
+nav{display:flex;gap:4px;border:1px solid #585858;border-radius:9px;padding:3px;background:#202020}
+button{font:600 .9rem/1.2 system-ui,sans-serif;padding:9px 17px;background:transparent;border:0;color:#d8d8d8;border-radius:6px;cursor:pointer}
+button[aria-pressed=true]{background:#e5e1d9;color:#191919}
+button:focus-visible,a:focus-visible{outline:2px solid #faa3a3;outline-offset:3px}
+a{color:inherit}
+@media(max-height:430px){main{gap:6px;padding:4px}.stage{width:min(100%,calc(100dvh - 56px))}}
+</style>
+<main aria-label="LAB Pocket Pal 360-degree turntable">
+  <div class="stage">
+    <video id="assembled" src="Pocket-Pal-assembled.mp4" controls muted loop autoplay playsinline preload="auto" poster="assembled.jpg" aria-label="Assembled R3 with the clear acrylic rim, coral inset grip and threaded red wire loop"></video>
+    <video id="open" src="Pocket-Pal-covers-off.mp4" controls muted loop playsinline preload="auto" hidden poster="open.jpg" aria-label="R3 with its covers removed, raw LCD connected on the front and protected LiPo connected on the back"></video>
+    <video id="board" src="Pocket-Pal-electronics.mp4" controls muted loop playsinline preload="auto" hidden poster="board.jpg" aria-label="Both faces of the populated R3 PCB, including the LCD ZIF, battery header, cartridge socket and USB-C"></video>
+  </div>
+  <nav aria-label="Enclosure configuration">
+    <button type="button" aria-controls="assembled" aria-pressed="true">Assembled</button>
+    <button type="button" aria-controls="open" aria-pressed="false">Covers off</button>
+    <button type="button" aria-controls="board" aria-pressed="false">Bare board</button>
+  </nav>
+  <div class="references"><a href="All-three-front-and-back.jpg">Front and rear views</a><a href="Board-identification.jpg">Board close-up</a><a href="../component-map.html">Interactive component map</a></div>
+  <noscript><a href="Pocket-Pal-assembled.mp4">Assembled video</a> · <a href="Pocket-Pal-covers-off.mp4">Covers-off video</a> · <a href="Pocket-Pal-electronics.mp4">Bare-board video</a></noscript>
+</main>
+<script>
+const buttons = Array.from(document.querySelectorAll('nav button'));
+let active = document.getElementById('assembled');
+let change = 0;
+async function select(next) {
+  const request = ++change;
+  if (next === active) return;
+  if (next.readyState < HTMLMediaElement.HAVE_METADATA) {
+    await new Promise(resolve => next.addEventListener('loadedmetadata', resolve, { once:true }));
+  }
+  if (request !== change) return;
+  const wasPlaying = !active.paused;
+  const angleTime = active.currentTime;
+  active.pause();
+  active.hidden = true;
+  active = next;
+  next.currentTime = angleTime % next.duration;
+  next.hidden = false;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('aria-controls') === next.id)));
+  if (wasPlaying) next.play().catch(() => {});
+}
+buttons.forEach(b => b.addEventListener('click', () => select(document.getElementById(b.getAttribute('aria-controls')))));
+</script>
+</html>

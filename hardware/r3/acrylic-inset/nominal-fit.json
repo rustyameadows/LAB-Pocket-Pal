@@ -1,0 +1,8 @@
+{
+  "board_source": "Pocket-Pal-R3.step",
+  "board_refdes_count": 78,
+  "module_and_insulation_items": 33,
+  "criterion_mm3": 0.001,
+  "rigid_body_intersections_mm3": {},
+  "bare_board_film_refdes_count": 78
+}
