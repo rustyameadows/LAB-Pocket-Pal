@@ -2,11 +2,14 @@
 
 LAB Pocket Pal is a virtual-pet keychain built around the full-size LAB Pocket Cartridge. The Pal is the habitat. The removable SD card carries the pet’s name and care history between hosts. [Pocket Cartridge project](https://github.com/rustyameadows/LAB-Pocket-Cartridge)
 
-![Square Pocket Pal seen from the front and underside. Four small coral keys and a USB-C port sit on the bottom end.](docs/images/bottom-edge-keys.png)
+![CAD render of the Pocket Pal with four coral oval keys on the lower edge and a sculpted battery back.](hardware/r1/views/controls-and-grip.jpg)
 
-The current concept wraps the color screen in a **39.2 × 39.2 mm** clear acrylic face with an equal border on all four sides. Four small coral buttons sit underneath, along the lower PCB edge. The bottom USB-C port sits behind the row. [Front, underside and control layout](docs/edge-controls.md)
+The R1 mechanical prototype wraps a square color display in a clear acrylic lens. Four crowned **4.6 × 2.0 mm** buttons press inward from the bottom edge. A full-length Dunes battery shell and separate front frame bolt through the **39.2 × 39.2 mm** board, leaving its **1.0 mm** edge visible.
 
-**Print on US Letter at 100%.** The two-page outline sheet includes all six enclosure views, the board-mounted switches, the battery position, and an enlarged section showing how the caps press. Each page has a 50 mm scale bar. [Download the actual-size drawing](docs/print/Pocket-Pal-edge-controls-actual-size.pdf)
+- [Mechanical build and assembly guide](hardware/r1/README.md) includes the battery location, hardware, fit checks and photos rendered from CAD.
+- [Download the STEP assembly](hardware/r1/Pocket-Pal-R1.step) or the [individual printable parts](hardware/r1/print/).
+- [Print the enclosure and PCB at actual size](hardware/r1/Pocket-Pal-R1-actual-size.pdf) on US Letter at 100%. Both sheets have a 50 mm scale bar.
+- [Switch test PCB and Gerbers](hardware/r1/pcb/) let you try all four controls using physical switches. The powered mainboard is still in development.
 
 ## Inside the Pal
 

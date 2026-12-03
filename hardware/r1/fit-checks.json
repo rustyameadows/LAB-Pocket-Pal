@@ -1,0 +1,51 @@
+{
+  "units": "mm; overlap volumes in mm3",
+  "model": "LAB Pocket Pal R1",
+  "component_count": 46,
+  "tested_static_pairs": 946,
+  "invalid_parts": [],
+  "unexpected_overlaps": [],
+  "intentional_wire_terminations": [
+    [
+      "protected_cell_max",
+      "battery_lead_1",
+      0.10453
+    ],
+    [
+      "protected_cell_max",
+      "battery_lead_2",
+      0.10453
+    ],
+    [
+      "JST_service_envelope",
+      "battery_lead_1",
+      0.01965
+    ],
+    [
+      "JST_service_envelope",
+      "battery_lead_2",
+      0.02858
+    ]
+  ],
+  "key_travel_steps_per_button": 13,
+  "key_travel_sweep_mm": 0.24,
+  "key_sweep_hits": [],
+  "hard_stop_catches_overtravel": true,
+  "insertion_hits": [],
+  "driver_bore_hits": [],
+  "tether_gauge_diameter_mm": 1.5,
+  "tether_interference_mm3": 0.0,
+  "outline_mm": [
+    39.2,
+    39.2
+  ],
+  "exposed_FR4_height_mm": 1.0,
+  "front_profile_total_width_mm": 39.83,
+  "rear_grip_total_width_mm": 41.35,
+  "pcb_plane_nominal_shell_step_mm": 0.25,
+  "front_lens_to_LCD_mm": 0.235,
+  "max_cell_to_separator_mm": 0.5,
+  "max_cell_to_shell_floor_mm": 0.3,
+  "nominal_cell_pocket_depth_mm": 6.5,
+  "acceptance_pass": true
+}
