@@ -26,6 +26,7 @@ Both hosts use the Xunpu SD-102. On the 4-inch Pocket R5 the upper board edge is
 | [Named STEP assembly](Pocket-Pal-R2.step) | Inspect the stack, isolate the battery, section the button guides or measure a part. Units are millimeters. |
 | [Actual-size outline drawings](Pocket-Pal-R2-actual-size.pdf) | Two US Letter sheets. Print at 100% and measure the 50 mm bar. Includes enclosure and populated-board study views, a button detail and a battery section. |
 | [Printable solids](print/) | Print one front frame, one battery back, one retaining sill and four copies of the oval cap. The PCB and cell gauges are optional fit dummies. |
+| [Sculpted inset back options](sculpted-backs/) | Soft Dunes and Deep Dunes each include a complete one-piece fit test and a hollow replacement rear shell for R2. |
 | [Acrylic lens](lens-1p2mm.dxf) · [underside mask](window-mask.dxf) · [PET separator](separator-0p25mm.dxf) | Full-size 2D cut profiles. The outer edge of the finished lens has a 0.38 mm round-over in the STEP. |
 | [Switch fixture fabrication ZIP](pcb/Pocket-Pal-R2-key-fixture-fabrication.zip) · [editable KiCad board](pcb/Pocket-Pal-R2-key-fixture.kicad_pcb) | Two copper layers, 1.0 mm FR4. Includes plated slots, unplated holes and the routed board perimeter. The [board DXF](board-profile-1mm.dxf) is also available for a mechanical gauge. |
 

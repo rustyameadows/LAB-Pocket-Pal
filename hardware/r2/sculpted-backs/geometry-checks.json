@@ -1,0 +1,34 @@
+{
+  "soft-dunes": {
+    "stl_watertight": true,
+    "connected_surface_count": 1,
+    "whole_fit_dimensions_mm": [
+      39.2,
+      47.45,
+      20.937
+    ],
+    "rear_width_at_seam_mm": 36.871,
+    "seated_card_projection_mm": 8.25,
+    "centerline_crest_to_trough_mm": 1.038,
+    "sampled_minimum_pocket_floor_mm": 1.157,
+    "maximum_sampled_fit_to_shell_face_difference_mm": 0.047,
+    "floor_samples": 2576,
+    "clear_screw_bores": 4
+  },
+  "deep-dunes": {
+    "stl_watertight": true,
+    "connected_surface_count": 1,
+    "whole_fit_dimensions_mm": [
+      39.2,
+      47.45,
+      21.585
+    ],
+    "rear_width_at_seam_mm": 36.871,
+    "seated_card_projection_mm": 8.25,
+    "centerline_crest_to_trough_mm": 1.66,
+    "sampled_minimum_pocket_floor_mm": 1.176,
+    "maximum_sampled_fit_to_shell_face_difference_mm": 0.076,
+    "floor_samples": 2576,
+    "clear_screw_bores": 4
+  }
+}
